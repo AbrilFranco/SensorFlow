@@ -1,0 +1,143 @@
+:root {
+  --bg: #1e1e1e;
+  --card: #2b2b2b;
+  --text: #ffffff;
+  --accent: #646cff;
+  --danger: #ff4444;
+}
+
+/* Fondo general */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* CONTENEDOR PRINCIPAL CENTRADO */
+.contenedor {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* 🔥 centra TODO */
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* FORMULARIO */
+.formulario {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;  /* 🔥 centra inputs */
+  flex-wrap: wrap;
+}
+
+.formulario input,
+.formulario select {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  min-width: 150px;
+}
+
+.formulario button {
+  background: var(--accent);
+  border: none;
+  padding: 10px 18px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.formulario button:hover {
+  opacity: 0.9;
+}
+
+/* FILTRO */
+.filtros {
+  margin-bottom: 20px;
+  text-align: center; /* 🔥 centrado */
+}
+
+/* GRID DE TARJETAS */
+.grid-sensores {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  justify-items: center; /* 🔥 centra tarjetas */
+}
+
+/* TARJETAS */
+.tarjeta-sensor {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 260px;
+  text-align: center; /* 🔥 centra contenido */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+
+/* VALOR */
+.valor {
+  font-size: 1.8rem;
+  margin: 12px 0;
+  font-weight: bold;
+}
+
+/* BOTÓN ELIMINAR */
+.btn-eliminar {
+  background: var(--danger);
+  border: none;
+  padding: 10px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.btn-eliminar:hover {
+  opacity: 0.85;
+}
+
+/* MENSAJES */
+.error {
+  background: #ff444433;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.cargando {
+  text-align: center;
+  margin: 20px 0;
+}
+
+/* RESPONSIVE (CELULAR) */
+@media (max-width: 768px) {
+  .formulario {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .formulario input,
+  .formulario select,
+  .formulario button {
+    width: 100%;
+    max-width: 300px;
+  }
+}
